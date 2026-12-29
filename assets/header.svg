@@ -1,0 +1,105 @@
+<svg width="960" height="248" viewBox="0 0 960 248" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="header-title header-desc">
+  <title id="header-title">ASLADDIIN — Information Technology &amp; Development</title>
+  <desc id="header-desc">Asladdiin Abduqaadir — Full-Stack Developer specializing in Java Backend, REST APIs, System Design, and Databases.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11131C" />
+      <stop offset="55%" stop-color="#161824" />
+      <stop offset="100%" stop-color="#1A1B27" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#7DCFFF" />
+      <stop offset="100%" stop-color="#BB9AF7" />
+    </linearGradient>
+
+    <linearGradient id="verticalAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2A2F45" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Dark Charcoal Card -->
+  <rect x="1" y="1" width="958" height="246" rx="14" fill="url(#bgGrad)" stroke="#2B3045" stroke-width="1.5" />
+
+  <!-- Subtle Technical Grid Overlay (Right Side) -->
+  <rect x="520" y="2" width="437" height="244" rx="13" fill="url(#subtleGrid)" opacity="0.55" />
+
+  <!-- Ambient Accents -->
+  <circle cx="835" cy="64" r="150" fill="url(#cyanGlow)" />
+  <circle cx="770" cy="200" r="145" fill="url(#purpleGlow)" />
+
+  <!-- Minimalist System Topology Motif (Right) -->
+  <g stroke="#3B4261" stroke-width="1.3" fill="none" opacity="0.85">
+    <line x1="765" y1="68" x2="848" y2="112" />
+    <line x1="765" y1="168" x2="848" y2="112" />
+    <line x1="848" y1="112" x2="898" y2="112" />
+    <line x1="765" y1="68" x2="765" y2="168" stroke-dasharray="3 4" />
+  </g>
+  <g>
+    <rect x="739" y="52" width="52" height="30" rx="6" fill="#1E2233" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="765" y="71" text-anchor="middle" fill="#7DCFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">API</text>
+
+    <rect x="739" y="153" width="52" height="30" rx="6" fill="#1E2233" stroke="#BB9AF7" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="765" y="172" text-anchor="middle" fill="#BB9AF7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">DB</text>
+
+    <rect x="822" y="97" width="54" height="30" rx="6" fill="#1E2233" stroke="#7DCFFF" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="849" y="116" text-anchor="middle" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">CORE</text>
+
+    <circle cx="902" cy="112" r="5" fill="#38BDF8" opacity="0.85" />
+  </g>
+
+  <!-- Left Accent Bar -->
+  <rect x="44" y="38" width="4" height="172" rx="2" fill="url(#verticalAccent)" />
+
+  <!-- Brand Eyebrow -->
+  <text x="68" y="56" fill="#7DCFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600" letter-spacing="1.6">
+    ASLADDIIN  —  INFORMATION TECHNOLOGY &amp; DEVELOPMENT
+  </text>
+
+  <!-- Developer Name -->
+  <text x="68" y="106" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.4">
+    Asladdiin Abduqaadir
+  </text>
+
+  <!-- Accent Gradient Underline -->
+  <rect x="68" y="120" width="220" height="2.5" rx="1.25" fill="url(#accentGrad)" />
+
+  <!-- Professional Title -->
+  <text x="68" y="150" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">
+    Full-Stack Developer
+    <tspan fill="#38BDF8">  |  </tspan>
+    Java Backend
+    <tspan fill="#BB9AF7">  |  </tspan>
+    APIs
+    <tspan fill="#38BDF8">  |  </tspan>
+    System Design
+    <tspan fill="#BB9AF7">  |  </tspan>
+    Databases
+  </text>
+
+  <!-- Concise Specialization Statement -->
+  <text x="68" y="182" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+    Building resilient REST APIs, relational data models, and offline-first web &amp; mobile platforms.
+  </text>
+
+  <!-- Subtle Context Footer Line inside Banner -->
+  <text x="68" y="210" fill="#8B9BB4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="0.4">
+    B.Sc. Information Technology · Haramaya University · Oromia, Ethiopia
+  </text>
+</svg>
