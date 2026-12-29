@@ -4,18 +4,38 @@
 
 
 
+<div align="center">
+
 [![GitHub](https://img.shields.io/badge/GitHub-Asladdiin92-181717?style=flat-square&logo=github)](https://github.com/Asladdiin92)
 [![Resume and portfolio](https://img.shields.io/badge/Resume%20%26%20Portfolio-asladin.me-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://asladin.me)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:asladdiinabduqaadir@gmail.com)
-[![Analytics CI/CD](https://github.com/Asladdiin92/Asladdiin92/actions/workflows/update-profile-analytics.yml/badge.svg)](https://github.com/Asladdiin92/Asladdiin92/actions/workflows/update-profile-analytics.yml)
+[![Update profile analytics](https://github.com/Asladdiin92/Asladdiin92/actions/workflows/update-profile-analytics.yml/badge.svg)](https://github.com/Asladdiin92/Asladdiin92/actions/workflows/update-profile-analytics.yml)
+
+[![committers.top Ethiopia Rank](https://user-badge.committers.top/ethiopia/Asladdiin92.svg)](https://user-badge.committers.top/ethiopia/Asladdiin92)
+[![Followers](https://img.shields.io/github/followers/Asladdiin92?style=flat-square&logo=github&label=Followers&color=2f81f7)](https://github.com/Asladdiin92?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Asladdiin92?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=e3b341)](https://github.com/Asladdiin92?tab=repositories)
+[![Profile Views](https://hits.sh/github.com/Asladdiin92.svg?style=flat-square&label=Profile%20Views&color=238636)](https://hits.sh/github.com/Asladdiin92/)
 
 [Resume and portfolio](https://asladin.me)
 
+</div>
+
+<!-- Alternative committers.top All Contributions rank badge:
+[![committers.top Ethiopia Rank](https://user-badge.committers.top/ethiopia_private/Asladdiin92.svg)](https://user-badge.committers.top/ethiopia_private/Asladdiin92)
+-->
+<!-- Komarev Profile Views fallback (currently timing out on komarev.com):
+![Profile Views](https://komarev.com/ghpvc/?username=Asladdiin92&style=flat-square&label=Profile+Views&color=238636)
+-->
+
 ---
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7CFFB2&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;Java+Backend+Engineer;API+%26+System+Design;Database+Design+%26+Architecture;Building+Practical%2C+Maintainable+Software" alt="Full-Stack Developer, Java Backend Engineer, API and System Design, Database Design and Architecture" /> </p>
 
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=4500&pause=1200&color=9CA3AF&center=true&vCenter=true&width=850&lines=I+build+practical%2C+maintainable+software+with+a+focus+on+backend+engineering.;I+design+database-driven+applications+and+full-stack+products." alt="I build practical, maintainable software with a focus on backend engineering, database-driven applications, and full-stack products." /> 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7CFFB2&center=true&vCenter=true&width=600&height=44&lines=Full-Stack+Developer;Java+Backend+Engineer;API+%26+System+Design;Database+Design+%26+Architecture;Building+Practical%2C+Maintainable+Software" alt="Full-Stack Developer, Java Backend Engineer, API and System Design, Database Design and Architecture" />
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=4500&pause=1200&color=9CA3AF&center=true&vCenter=true&width=740&height=36&lines=I+build+practical%2C+maintainable+software+with+a+focus+on+backend+engineering.;I+design+database-driven+applications+and+full-stack+products." alt="I build practical, maintainable software with a focus on backend engineering, database-driven applications, and full-stack products." />
+</p>
 
 ## About Me
 
@@ -33,10 +53,13 @@ My current engineering focus is:
 I enjoy taking an idea from **requirements → architecture → implementation → database → API → user interface**.
 
 ---
+
 ## Live URL projects
-https://academic-bice.vercel.app/
-https://cci-department-guidance.vercel.app/
-https://blockchair-test.vercel.app/
+
+- **[Academic Command Center](https://academic-bice.vercel.app/)** — Haramaya University Year IV IT semester & study progress dashboard
+- **[CCI Department Guidance](https://cci-department-guidance.vercel.app/)** — Computing & Informatics department pathways & reflection assessment platform
+- **[Blockchair Dashboard](https://blockchair-test.vercel.app/)** — Multi-chain blockchain network statistics explorer
+
 ## Engineering Focus
 
 <table>
@@ -147,6 +170,7 @@ A structured-data exploration and processing project focused on application desi
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=.net&logoColor=white)
+
 ---
 
 ## Engineering Principles
@@ -174,8 +198,7 @@ Learn continuously
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=asladdiin92"
-    width="100%"
+    src="https://streak-stats.demolab.com?user=Asladdiin92&theme=github-dark-blue&hide_border=true"
     alt="GitHub contribution streak"
   />
 </p>
