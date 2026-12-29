@@ -41,15 +41,15 @@
       <h3>Suuqa-Koo</h3>
       <p>Offline-first Android shop &amp; customer credit ledger with automated Telebirr, CBE Birr &amp; E-birr receipt parsing and offline CameraX + ML Kit OCR scanning.</p>
       <p><strong>Stack:</strong> Android (Java) · SQLite · CameraX · ML Kit OCR</p>
-      <p><a href="https://github.com/Asladdiin92/suuqakoo-releases">APK Releases →</a> · <em>Public Releases</em></p>
+      <p><a href="https://suuqakoo.asladin.me">Download Portal →</a> · <a href="https://github.com/Asladdiin92/suuqakoo-releases">APK Releases →</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>EthioIT ExitPrep</h3>
-      <p>Offline-capable Ethiopian IT Exit Exam preparation platform engineered with blueprint-aligned mock exams, FastAPI services, and resilient sync queues.</p>
-      <p><strong>Stack:</strong> FastAPI · Supabase PostgreSQL · SQLite Sync</p>
-      <p><a href="https://github.com/Asladdiin92/ethio_it_exitprep">Repository →</a> · <em>Open Source</em></p>
+      <p>Offline-capable Ethiopian IT Exit Exam platform with blueprint-aligned mock exams, multi-tenant FastAPI &amp; Supabase SaaS backend, and Flutter/React Native sync clients.</p>
+      <p><strong>Stack:</strong> FastAPI · Next.js · Supabase PostgreSQL · SQLCipher · Flutter/Drift</p>
+      <p><a href="https://github.com/Asladdiin92/SaaS_Learning_Exit_Exam_Platform">SaaS Repo →</a> · <a href="https://github.com/Asladdiin92/ethio_it_exitprep">Flutter Repo →</a> · <a href="https://saa-s-learning-exit-exam-platform.vercel.app">Admin Portal →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>NetDesign Companion</h3>
